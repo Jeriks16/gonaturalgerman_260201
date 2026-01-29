@@ -57,8 +57,8 @@ const Footer = () => {
             <ul className="space-y-3 font-body text-sm text-primary-foreground/70">
               <li className="flex items-center gap-3">
                 <Mail className="w-4 h-4 text-earth-warm" />
-                <a href="mailto:info@gonaturalgerman.com" className="hover:text-earth-warm transition-colors">
-                  info@gonaturalgerman.com
+                <a href="mailto:learn@gonaturalgerman.com" className="hover:text-earth-warm transition-colors">
+                  learn@gonaturalgerman.com
                 </a>
               </li>
               <li className="flex items-center gap-3">
