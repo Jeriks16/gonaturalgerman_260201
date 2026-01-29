@@ -39,7 +39,7 @@ const Hero = () => {
         >
           Sumérgete en el Alemán
           <br />
-          <span className="text-earth-warm">y en el Bosque</span>
+          <span className="text-earth-warm">y en el Bosque del Montseny</span>
         </motion.h1>
 
         <motion.p
@@ -48,7 +48,7 @@ const Hero = () => {
           transition={{ duration: 0.8, delay: 0.6 }}
           className="font-body text-lg md:text-xl text-primary-foreground/90 max-w-2xl mx-auto mb-4 font-light"
         >
-          Curso intensivo de alemán para principiantes
+          Curso intensivo de alemán para principiantes cerca de Barcelona
         </motion.p>
 
         <motion.p
