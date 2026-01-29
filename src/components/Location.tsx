@@ -25,10 +25,15 @@ const Location = () => {
             <h2 className="font-display text-4xl md:text-5xl text-primary-foreground mb-6">
               Parque Natural del Montseny
             </h2>
-            <p className="font-body text-primary-foreground/80 leading-relaxed mb-8">
+            <p className="font-body text-primary-foreground/80 leading-relaxed mb-4">
               El curso se realiza en una casa particular amplia y acogedora, situada 
               en pleno Parque Natural del Montseny, rodeada de bosque y tranquilidad. 
               Un entorno boscoso, ideal para concentrarse, relajarse y aprender.
+            </p>
+            <p className="font-body text-primary-foreground/80 leading-relaxed mb-8">
+              En la casa también viven nuestros compañeros peludos: <span className="text-earth-warm">Oscar</span>, 
+              un perro cariñoso, y <span className="text-earth-warm">Dulcino</span>, un gato tranquilo, 
+              que forman parte del ambiente acogedor y natural del lugar.
             </p>
 
             <div className="space-y-4 mb-8">
