@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
-import { MapPin, Train, Clock, ExternalLink } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { MapPin, Train, Clock } from "lucide-react";
+
 import classroom1 from "@/assets/classroom-1.jpg";
 import classroom2 from "@/assets/classroom-2.jpg";
 
@@ -46,7 +46,7 @@ const Location = () => {
                 <div>
                   <h4 className="font-display text-lg text-primary-foreground mb-1">Ubicación</h4>
                   <p className="font-body text-sm text-primary-foreground/70">
-                    A unos 50 km de Barcelona, en el corazón del Montseny
+                    A unos 50 km de Barcelona, cerca del pueblo de Montseny
                   </p>
                 </div>
               </div>
@@ -77,17 +77,6 @@ const Location = () => {
               </div>
             </div>
 
-            <Button variant="earthOutline" size="lg" asChild>
-              <a 
-                href="https://www.google.com/maps/place/41%C2%B045'34.8%22N+2%C2%B023'07.0%22E/" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2"
-              >
-                Ver ubicación en mapa
-                <ExternalLink className="w-4 h-4" />
-              </a>
-            </Button>
           </motion.div>
 
           {/* Classroom photos and map */}
@@ -118,24 +107,6 @@ const Location = () => {
             <p className="text-center text-sm text-primary-foreground/60 font-body italic">
               Nuestro acogedor espacio de aprendizaje
             </p>
-            
-            {/* Map */}
-            <div className="relative">
-              <div className="aspect-video bg-forest-medium/50 rounded-xl overflow-hidden border border-primary-foreground/10">
-                <iframe 
-                  src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d2979.123456!2d2.385278!3d41.759667!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNDHCsDQ1JzM0LjgiTiAywrAyMycwNy4wIkU!5e0!3m2!1ses!2ses!4v1700000000000!5m2!1ses!2ses"
-                  width="100%"
-                  height="100%"
-                  style={{ border: 0, filter: 'grayscale(20%) contrast(1.1)' }}
-                  allowFullScreen
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  title="Ubicación del curso"
-                />
-              </div>
-              {/* Decorative corner */}
-              <div className="absolute -bottom-4 -right-4 w-24 h-24 border-2 border-earth-warm/30 rounded-xl -z-10" />
-            </div>
           </motion.div>
         </div>
       </div>
