@@ -1,6 +1,8 @@
 import { motion } from "framer-motion";
 import { MapPin, Train, Clock, ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import classroom1 from "@/assets/classroom-1.jpg";
+import classroom2 from "@/assets/classroom-2.jpg";
 
 const Location = () => {
   return (
@@ -88,28 +90,52 @@ const Location = () => {
             </Button>
           </motion.div>
 
-          {/* Map placeholder with decorative elements */}
+          {/* Classroom photos and map */}
           <motion.div
             initial={{ opacity: 0, x: 40 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="relative"
+            className="space-y-4"
           >
-            <div className="aspect-square bg-forest-medium/50 rounded-2xl overflow-hidden border border-primary-foreground/10">
-              <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d2979.123456!2d2.385278!3d41.759667!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNDHCsDQ1JzM0LjgiTiAywrAyMycwNy4wIkU!5e0!3m2!1ses!2ses!4v1700000000000!5m2!1ses!2ses"
-                width="100%"
-                height="100%"
-                style={{ border: 0, filter: 'grayscale(20%) contrast(1.1)' }}
-                allowFullScreen
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                title="Ubicación del curso"
-              />
+            {/* Classroom photos */}
+            <div className="grid grid-cols-2 gap-4">
+              <div className="relative rounded-xl overflow-hidden border border-primary-foreground/10">
+                <img 
+                  src={classroom1} 
+                  alt="Aula acogedora con vista al bosque" 
+                  className="w-full h-48 object-cover hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div className="relative rounded-xl overflow-hidden border border-primary-foreground/10">
+                <img 
+                  src={classroom2} 
+                  alt="Mesa de trabajo con luz natural" 
+                  className="w-full h-48 object-cover hover:scale-105 transition-transform duration-500"
+                />
+              </div>
             </div>
-            {/* Decorative corner */}
-            <div className="absolute -bottom-4 -right-4 w-24 h-24 border-2 border-earth-warm/30 rounded-2xl -z-10" />
+            <p className="text-center text-sm text-primary-foreground/60 font-body italic">
+              Nuestro acogedor espacio de aprendizaje
+            </p>
+            
+            {/* Map */}
+            <div className="relative">
+              <div className="aspect-video bg-forest-medium/50 rounded-xl overflow-hidden border border-primary-foreground/10">
+                <iframe 
+                  src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d2979.123456!2d2.385278!3d41.759667!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNDHCsDQ1JzM0LjgiTiAywrAyMycwNy4wIkU!5e0!3m2!1ses!2ses!4v1700000000000!5m2!1ses!2ses"
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0, filter: 'grayscale(20%) contrast(1.1)' }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Ubicación del curso"
+                />
+              </div>
+              {/* Decorative corner */}
+              <div className="absolute -bottom-4 -right-4 w-24 h-24 border-2 border-earth-warm/30 rounded-xl -z-10" />
+            </div>
           </motion.div>
         </div>
       </div>
