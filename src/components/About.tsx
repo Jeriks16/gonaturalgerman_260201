@@ -82,12 +82,13 @@ const About = () => {
             </div>
             <h3 className="font-display text-2xl text-foreground mb-4">Inga</h3>
             <p className="font-body text-muted-foreground leading-relaxed text-sm">
-              Soy arquitecta-urbanista de formación y llevo ya más de 20 años viviendo 
-              en Cataluña. Tengo una larga trayectoria en el ámbito educativo y formación 
-              en pedagogía Waldorf. He enseñado alemán a niños, jóvenes y adultos, así 
-              como temas medioambientales. Me apasiona acompañar a las personas en su 
-              proceso de aprendizaje y observar cómo integran un nuevo idioma de forma 
-              viva y con sentido.
+              Llevo muchos años en el mundo de la educación, me apasiona la educación 
+              Waldorf de la cual me formé y a parte de enseñar alemán a niños, jóvenes 
+              y adultos y dado clases sobre temas medioambientales. Me gusta mucho la 
+              enseñanza y estar con personas, ver cómo aprenden y que hace sentido para 
+              ellos y como incorporan los nuevos conceptos, sonidos, y gramática de un 
+              idioma nuevo. Ademas me gusta estar en en contacto con mis raíces 
+              germánicas, lo cual disfruto mucho.
             </p>
           </motion.div>
         </div>
