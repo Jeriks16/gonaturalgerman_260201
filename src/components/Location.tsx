@@ -1,12 +1,9 @@
 import { motion } from "framer-motion";
 import { MapPin, Train, Clock } from "lucide-react";
-
 import classroom1 from "@/assets/classroom-1.jpg";
 import classroom2 from "@/assets/classroom-2.jpg";
-
 const Location = () => {
-  return (
-    <section id="lugar" className="py-24 bg-forest-dark text-primary-foreground relative overflow-hidden">
+  return <section id="lugar" className="py-24 bg-forest-dark text-primary-foreground relative overflow-hidden">
       {/* Background pattern */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_30%_70%,rgba(255,255,255,0.1)_0%,transparent_50%)]" />
@@ -15,12 +12,18 @@ const Location = () => {
       <div className="container mx-auto px-4 relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
           {/* Content */}
-          <motion.div
-            initial={{ opacity: 0, x: -40 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.8 }}
-          >
+          <motion.div initial={{
+          opacity: 0,
+          x: -40
+        }} whileInView={{
+          opacity: 1,
+          x: 0
+        }} viewport={{
+          once: true,
+          margin: "-100px"
+        }} transition={{
+          duration: 0.8
+        }}>
             <span className="text-earth-warm font-body text-sm tracking-[0.2em] uppercase block mb-4">
               El Lugar
             </span>
@@ -80,38 +83,32 @@ const Location = () => {
           </motion.div>
 
           {/* Classroom photos and map */}
-          <motion.div
-            initial={{ opacity: 0, x: 40 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-            className="space-y-4"
-          >
+          <motion.div initial={{
+          opacity: 0,
+          x: 40
+        }} whileInView={{
+          opacity: 1,
+          x: 0
+        }} viewport={{
+          once: true,
+          margin: "-100px"
+        }} transition={{
+          duration: 0.8,
+          delay: 0.2
+        }} className="space-y-4">
             {/* Classroom photos */}
             <div className="grid grid-cols-2 gap-4">
               <div className="relative rounded-xl overflow-hidden border border-primary-foreground/10">
-                <img 
-                  src={classroom1} 
-                  alt="Aula acogedora con vista al bosque" 
-                  className="w-full h-48 object-cover hover:scale-105 transition-transform duration-500"
-                />
+                <img src={classroom1} alt="Aula acogedora con vista al bosque" className="w-full h-48 object-cover hover:scale-105 transition-transform duration-500" />
               </div>
               <div className="relative rounded-xl overflow-hidden border border-primary-foreground/10">
-                <img 
-                  src={classroom2} 
-                  alt="Mesa de trabajo con luz natural" 
-                  className="w-full h-48 object-cover hover:scale-105 transition-transform duration-500"
-                />
+                <img src={classroom2} alt="Mesa de trabajo con luz natural" className="w-full h-48 object-cover hover:scale-105 transition-transform duration-500" />
               </div>
             </div>
-            <p className="text-center text-sm text-primary-foreground/60 font-body italic">
-              Nuestro acogedor espacio de aprendizaje
-            </p>
+            <p className="text-center text-sm text-primary-foreground/60 font-body italic">Nuestro espacio de aprendizaje</p>
           </motion.div>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default Location;
