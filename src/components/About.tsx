@@ -1,5 +1,7 @@
 import { motion } from "framer-motion";
 import { Leaf } from "lucide-react";
+import juliaPhoto from "@/assets/julia.webp";
+import ingaPhoto from "@/assets/inga.webp";
 
 const About = () => {
   return (
@@ -44,8 +46,12 @@ const About = () => {
             transition={{ duration: 0.8 }}
             className="bg-card rounded-2xl p-8 shadow-card border border-border/50"
           >
-            <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
-              <span className="font-display text-2xl text-primary">J</span>
+            <div className="w-24 h-24 rounded-full overflow-hidden mb-6 border-2 border-primary/20 shadow-md">
+              <img 
+                src={juliaPhoto} 
+                alt="Julia" 
+                className="w-full h-full object-cover"
+              />
             </div>
             <h3 className="font-display text-2xl text-foreground mb-4">Julia</h3>
             <p className="font-body text-muted-foreground leading-relaxed text-sm">
@@ -67,8 +73,12 @@ const About = () => {
             transition={{ duration: 0.8, delay: 0.1 }}
             className="bg-card rounded-2xl p-8 shadow-card border border-border/50"
           >
-            <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mb-6">
-              <span className="font-display text-2xl text-accent">I</span>
+            <div className="w-24 h-24 rounded-full overflow-hidden mb-6 border-2 border-accent/20 shadow-md">
+              <img 
+                src={ingaPhoto} 
+                alt="Inga" 
+                className="w-full h-full object-cover"
+              />
             </div>
             <h3 className="font-display text-2xl text-foreground mb-4">Inga</h3>
             <p className="font-body text-muted-foreground leading-relaxed text-sm">
