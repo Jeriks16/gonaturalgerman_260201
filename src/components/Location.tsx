@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { MapPin, Train, Clock } from "lucide-react";
 import classroom1 from "@/assets/classroom-1.jpg";
 import classroom2 from "@/assets/classroom-2.jpg";
+import ubicacion from "@/assets/ubicacion.png";
 const Location = () => {
   return <section id="lugar" className="py-24 bg-forest-dark text-primary-foreground relative overflow-hidden">
       {/* Background pattern */}
@@ -96,6 +97,12 @@ const Location = () => {
           duration: 0.8,
           delay: 0.2
         }} className="space-y-4">
+            {/* Location photo */}
+            <div className="relative rounded-xl overflow-hidden border border-primary-foreground/10 mb-4">
+              <img src={ubicacion} alt="Vista del Parque Natural del Montseny con la ubicación del curso" className="w-full h-64 object-cover hover:scale-105 transition-transform duration-500" />
+            </div>
+            <p className="text-center text-sm text-primary-foreground/60 font-body italic mb-6">Nuestra ubicación en el Montseny</p>
+            
             {/* Classroom photos */}
             <div className="grid grid-cols-2 gap-4">
               <div className="relative rounded-xl overflow-hidden border border-primary-foreground/10">
