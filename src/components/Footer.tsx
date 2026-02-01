@@ -67,7 +67,7 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-3">
                 <Instagram className="w-4 h-4 text-earth-warm" />
-                <a href="#" className="hover:text-earth-warm transition-colors">
+                <a href="https://www.instagram.com/gonaturalgerman/" target="_blank" rel="noopener noreferrer" className="hover:text-earth-warm transition-colors">
                   @gonaturalgerman
                 </a>
               </li>
