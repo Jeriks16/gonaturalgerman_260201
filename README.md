@@ -1,73 +1,67 @@
-# Welcome to your Lovable project
+# Go Natural German - Curso Intensivo de Alemán en el Montseny
 
-## Project info
+Sitio web para el curso intensivo de alemán para principiantes en el Parque Natural del Montseny.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Descripción
 
-## How can I edit this code?
+Go Natural German es un curso intensivo de fin de semana donde puedes aprender alemán con profesoras nativas en un entorno natural y relajante, lejos del aula tradicional.
 
-There are several ways of editing your application.
+## Tecnologías
 
-**Use Lovable**
+Este proyecto está construido con:
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+- **Vite** - Build tool y servidor de desarrollo
+- **TypeScript** - Tipado estático
+- **React** - Biblioteca de UI
+- **shadcn-ui** - Componentes de UI
+- **Tailwind CSS** - Framework de CSS
+- **React Router** - Enrutamiento
+- **Framer Motion** - Animaciones
 
-Changes made via Lovable will be committed automatically to this repo.
+## Instalación
 
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+Para instalar las dependencias:
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+npm install
+```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## Desarrollo
 
-# Step 3: Install the necessary dependencies.
-npm i
+Para iniciar el servidor de desarrollo:
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```sh
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+El sitio estará disponible en `http://localhost:8080`
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Build
 
-**Use GitHub Codespaces**
+Para crear una build de producción:
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+```sh
+npm run build
+```
 
-## What technologies are used for this project?
+## Testing
 
-This project is built with:
+Para ejecutar los tests:
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+```sh
+npm test
+```
 
-## How can I deploy this project?
+Para ejecutar los tests en modo watch:
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+```sh
+npm run test:watch
+```
 
-## Can I connect a custom domain to my Lovable project?
+## Linting
 
-Yes, you can!
+Para verificar el código con ESLint:
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+```sh
+npm run lint
+```
