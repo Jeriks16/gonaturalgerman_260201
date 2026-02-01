@@ -21,7 +21,7 @@ const Hero = () => {
       }} transition={{
         duration: 0.8,
         delay: 0.2
-      }} className="flex items-center justify-center gap-2 mb-6">
+      }} className="hidden md:flex items-center justify-center gap-2 mb-6">
           <TreeDeciduous className="w-6 h-6 text-moss" />
           <span className="text-earth-warm font-body text-sm tracking-[0.3em] uppercase">
             Go Natural German
@@ -95,20 +95,20 @@ const Hero = () => {
       }} transition={{
         duration: 1,
         delay: 1.2
-      }} className="mt-16 flex flex-wrap justify-center gap-8 text-primary-foreground/80 text-sm font-body">
-          <div className="flex flex-col items-center">
-            <span className="text-2xl font-display text-earth-warm">14-15</span>
-            <span>Marzo 2026</span>
+      }} className="mt-16 flex flex-wrap justify-center gap-4 md:gap-8 text-primary-foreground/80 text-sm font-body">
+          <div className="flex flex-col items-center shrink-0">
+            <span className="text-xl md:text-2xl font-display text-earth-warm">14-15</span>
+            <span className="text-xs md:text-sm">Marzo 2026</span>
           </div>
-          <div className="w-px h-12 bg-primary-foreground/20" />
-          <div className="flex flex-col items-center">
-            <span className="text-2xl font-display text-earth-warm">21-22</span>
-            <span>Marzo 2026</span>
+          <div className="w-px h-10 md:h-12 bg-primary-foreground/20 shrink-0" />
+          <div className="flex flex-col items-center shrink-0">
+            <span className="text-xl md:text-2xl font-display text-earth-warm">21-22</span>
+            <span className="text-xs md:text-sm">Marzo 2026</span>
           </div>
-          <div className="w-px h-12 bg-primary-foreground/20" />
-          <div className="flex flex-col items-center">
-            <span className="text-2xl font-display text-earth-warm">8</span>
-            <span>Plazas máximo</span>
+          <div className="w-px h-10 md:h-12 bg-primary-foreground/20 shrink-0" />
+          <div className="flex flex-col items-center shrink-0">
+            <span className="text-xl md:text-2xl font-display text-earth-warm">8</span>
+            <span className="text-xs md:text-sm">Plazas máximo</span>
           </div>
         </motion.div>
       </div>
