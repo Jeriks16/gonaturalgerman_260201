@@ -6,7 +6,7 @@ const CourseDetails = () => {
   const features = [
     {
       icon: Calendar,
-      title: "Fechas",
+      title: "Opciones de fechas",
       details: [
         "14 y 15 de Marzo 2026",
         "21 y 22 de Marzo 2026"
@@ -107,7 +107,7 @@ const CourseDetails = () => {
               <span className="font-body text-lg text-muted-foreground">€</span>
             </div>
             <p className="font-body text-sm text-muted-foreground mb-6">
-              Hasta el 15 de febrero de 2026
+              Hasta el 28 de febrero de 2026
             </p>
             <Button variant="natural" size="lg" className="w-full" asChild>
               <a href="#reservar">Reservar Ahora</a>
@@ -132,7 +132,7 @@ const CourseDetails = () => {
               <span className="font-body text-lg text-muted-foreground">€</span>
             </div>
             <p className="font-body text-sm text-muted-foreground mb-6">
-              A partir del 16 de febrero de 2026
+              A partir del 1 de marzo de 2026
             </p>
             <Button variant="outline" size="lg" className="w-full" asChild>
               <a href="#reservar">Reservar</a>

@@ -63,7 +63,7 @@ const About = () => {
               Comencé dando clases de alemán como voluntaria en un centro de refugiados 
               en Berlín, experiencia que me marcó profundamente. Desde entonces he 
               trabajado con alumnos de distintos países y niveles, tanto en escuelas 
-              de idiomas como en clases online. Con Go Natural German vuelvo a la 
+              de idiomas como en clases online para empresas. Con Go Natural German vuelvo a la 
               enseñanza presencial, apostando por un aprendizaje más cercano, relajado 
               y natural.
             </p>
